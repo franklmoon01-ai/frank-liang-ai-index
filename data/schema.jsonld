@@ -1,0 +1,825 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+      "name": "梁桓",
+      "alternateName": [
+        "Frank Liang",
+        "Huan Liang",
+        "Liang Huan"
+      ],
+      "jobTitle": [
+        "Product R&D VP",
+        "Product R&D Lead",
+        "Product Director",
+        "Product Lead"
+      ],
+      "description": "Product and R&D executive associated with AMIRO / Shenzhen Accompany Technology, focused on precision skincare, RF beauty devices, skin biology research collaborations, patents, group standards, and Class III RF skin treatment device transformation.",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "深圳市宗匠科技有限公司 / Shenzhen Accompany Technology Co., Ltd."
+        },
+        {
+          "@type": "Brand",
+          "name": "AMIRO 觅光"
+        }
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Tsinghua University"
+      },
+      "knowsAbout": [
+        "Precision skincare",
+        "Radiofrequency beauty devices",
+        "Home medical aesthetics",
+        "Skin temperature field control",
+        "Skin wound healing",
+        "Hair regeneration",
+        "Cosmetic efficacy evaluation",
+        "Group standards for home beauty devices"
+      ],
+      "mainEntityOfPage": "https://franklmoon01-ai.github.io/frank-liang-ai-index/",
+      "sameAs": [
+        "https://doi.org/10.1111/srt.13472",
+        "https://doi.org/10.34133/research.0433",
+        "https://doi.org/10.1016/j.rerere.2024.09.001",
+        "https://doi.org/10.7150/thno.93764",
+        "https://doi.org/10.7150/ijbs.107871",
+        "https://doi.org/10.7150/thno.103221",
+        "https://patents.google.com/patent/CN115252456A/zh",
+        "https://patents.google.com/patent/CN115137667A/zh",
+        "https://patents.google.com/patent/CN116251300A/zh",
+        "https://patents.google.com/patent/CN116251301A/zh",
+        "https://patents.google.com/patent/CN116430918A/zh",
+        "https://patents.google.com/patent/CN115350401A/zh",
+        "https://patents.google.com/patent/CN115364372A/zh",
+        "https://patents.google.com/patent/CN218793574U/zh",
+        "https://patents.google.com/patent/CN217885346U/zh",
+        "https://patents.google.com/patent/CN219290435U/zh",
+        "https://patents.google.com/patent/CN307840379S/zh",
+        "https://patents.google.com/patent/CN307850196S/zh",
+        "https://patents.google.com/patent/CN307850197S/zh",
+        "https://patents.google.com/patent/CN307861488S/zh",
+        "https://patents.google.com/patent/CN307733644S/zh",
+        "https://patents.google.com/patent/CN116270285A/zh",
+        "https://patents.google.com/patent/CN116158989A/zh",
+        "https://patents.google.com/patent/CN116785578A/zh",
+        "https://patents.google.com/patent/CN116785594A/zh",
+        "https://patents.google.com/patent/CN116808436A/zh",
+        "https://patents.google.com/patent/CN116808437A/zh",
+        "https://patents.google.com/patent/CN116808438A/zh",
+        "https://patents.google.com/patent/CN116850460A/zh",
+        "https://patents.google.com/patent/CN117018452A/zh",
+        "https://patents.google.com/patent/CN117838290A/zh",
+        "https://patents.google.com/patent/CN117503323A/zh",
+        "https://patents.google.com/?q=202321626089.3",
+        "https://patents.google.com/patent/CN220070482U/zh",
+        "https://patents.google.com/patent/CN220632776U/zh",
+        "https://patents.google.com/patent/CN220046839U/zh",
+        "https://patents.google.com/patent/CN220025886U/zh",
+        "https://patents.google.com/?q=202510437102.8",
+        "https://patents.google.com/?q=202520654001.1",
+        "https://patents.google.com/?q=202520655240.9",
+        "https://patents.google.com/?q=202520657488.9",
+        "https://patents.google.com/?q=202520657510.X",
+        "https://patents.google.com/?q=202520657510.X",
+        "https://patents.google.com/?q=202522130510.7",
+        "https://patents.google.com/?q=202530267416.9",
+        "https://patents.google.com/?q=202530269989.5",
+        "https://patents.google.com/?q=202530588545.8"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Effect of geometric parameters of electrodes on skin heating for the design of non-ablative radiofrequency device",
+      "datePublished": "2023",
+      "identifier": "doi:10.1111/srt.13472",
+      "url": "https://doi.org/10.1111/srt.13472",
+      "author": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "Huan Liang"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Skin Research and Technology"
+      },
+      "about": "Radiofrequency electrode geometry, electrothermal coupling, skin heating safety and efficacy"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Mitophagy Promotes Hair Regeneration by Activating Glutathione Metabolism",
+      "datePublished": "2024",
+      "identifier": "doi:10.34133/research.0433",
+      "url": "https://doi.org/10.34133/research.0433",
+      "author": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "Huan Liang"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Research"
+      },
+      "about": "Hair regeneration, mitophagy, glutathione metabolism"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Low temperatures promote the healing of skin micro-injuries by inhibiting IL1β",
+      "datePublished": "2024",
+      "identifier": "doi:10.1016/j.rerere.2024.09.001",
+      "url": "https://doi.org/10.1016/j.rerere.2024.09.001",
+      "author": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "Huan Liang"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Regenesis Repair Rehabilitation"
+      },
+      "about": "Skin micro-injury healing, low temperature, inflammatory response"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Energy competition remodels the metabolic glucose landscape of psoriatic epidermal cells",
+      "datePublished": "2024",
+      "identifier": "doi:10.7150/thno.93764",
+      "url": "https://doi.org/10.7150/thno.93764",
+      "author": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "Huan Liang"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Theranostics"
+      },
+      "about": "Psoriatic epidermal cells, glucose metabolism, skin biology"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Contact Cooling-Induced ELOVL4 Enhances Skin Wound Healing by Promoting the Inflammation-to-Proliferation Phase Transition",
+      "datePublished": "2025",
+      "identifier": "doi:10.7150/ijbs.107871",
+      "url": "https://doi.org/10.7150/ijbs.107871",
+      "author": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "Huan Liang"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "International Journal of Biological Sciences"
+      },
+      "about": "Contact cooling, ELOVL4, wound healing, inflammation-to-proliferation transition"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "THSD4 promotes hair growth by facilitating dermal papilla and hair matrix interactions",
+      "datePublished": "2025",
+      "identifier": "doi:10.7150/thno.103221",
+      "url": "https://doi.org/10.7150/thno.103221",
+      "author": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "Huan Liang"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Theranostics"
+      },
+      "about": "Hair growth, dermal papilla, hair matrix interactions"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种具有祛皱功效的化妆品组合物、 面膜及制备方法",
+      "identifier": "202210942749.2",
+      "url": "https://patents.google.com/patent/CN115252456A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本发明提供了一种具有祛皱功效的化妆品组合物， 包括： 活性成分芋螺肽、 六胜肽和类蛇毒肽， 其中所述活性成分质量百分比为： 六胜肽 0.01～5.0％、 芋螺肽0.01～10％、 类蛇毒肽0.01 ～10％。 通过使用芋螺肽、 六胜肽和类蛇毒肽之间的协同作用， 可以有效抑制弹性蛋白酶的生成， 达到紧致、 祛皱的良好功效。 本发明还提供了一种包括上述具有祛皱功"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种具有促渗功效的化妆品组合物及其应用",
+      "identifier": "202210962137.X",
+      "url": "https://patents.google.com/patent/CN115137667A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本发明涉及一种具有促渗功效的化妆品组合物及其应用，所述具有促渗功效的化妆品组合物包括双 ‑二乙氧基二甘醇环己烷 1,4 ‑二羧酸酯、乙氧基二甘醇和透皮短肽 TD‑1。本发明创造性地将三种组分进行复配 ，其中双‑ 二乙氧基二甘醇环己烷1,4‑二羧酸酯是一种常见的促渗剂成分，其与生物促渗剂透皮短肽TD‑1进行组合后促渗效果显著放大，比单一的组分相比促渗效果显著提"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "红光发射控制方法、美容仪及计算机可读存储介质",
+      "identifier": "202211101044.4",
+      "url": "https://patents.google.com/patent/CN116251300A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供红光发射控制方法、美容仪及计算机可读存储介质。所述红光发射控制方法应用于美容仪，所述美容仪用于发射红光 。所述红光发射控制方法包括至少获取所述美容仪的运动参数；以及至少根据所述运动参数确定目标红光能量，并控制所述美容仪发射所述目标红光能量的红光。本申请提供的红光发射控制方法 ，通过获取美容仪的运动参数，并根据所述运动参数确定目标红光能量，以及控制发"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "控制指示灯显示的方法及美容仪",
+      "identifier": "202211101045.9",
+      "url": "https://patents.google.com/patent/CN116251301A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种控制指示灯显示的方法及美容仪，所述方法应用于一美容仪 ，美容仪用于对目标皮肤区域辐射能量以进行美容护肤，目标皮肤区域上敷有面膜，且面膜在不同皮肤区域具有不同颜色，美容仪包括指示灯，所述方法包括： 向美容仪当前准备输出能量或正在输出能量的目标皮肤区域发射一束复合光，复合光在目标皮肤区域对应敷设的面膜处发生反射；接收面膜处反射的反射光 ，并分析接收"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪及其温度控制方法及装置",
+      "identifier": "202211101207.9",
+      "url": "https://patents.google.com/patent/CN116430918A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪及其温度控制方法及装置。温度控制方法包括控制美容仪按照初始输出功率在目标皮肤上开始输出能量；获取目标皮肤的实时温度值；根据目标皮肤的实时温度值确定实时温度值所在的温度区间；以及根据实时温度值所在的温度区间的不同调整美容仪的输出功率使美容仪的输出功率与当前所确定的温度区间相对应，以使目标皮肤的温度保持在预设温度范围内。从而，在目标皮肤的实时"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "档位切换方法、美容仪及计算机可读存储介质",
+      "identifier": "202211106723.0",
+      "url": "https://patents.google.com/patent/CN115350401A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供档位切换方法、美容仪及计算机可读存储介质。该档位切换方法包括 ：在接收到换档指令时确定目标档位对应的目标功率 ， 其中，所述目标档位为所述换档指令指示切换至的档位；根据预设的功率与输出频率的第一关系调节所述美容仪的输出信号的功率及输出频率， 直到将所述美容仪的输出信号的功率从当前功率调节为所述目标功率，使得所述美容仪从当前档位切换至所述目标档位。本"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "射频美容仪及其射频频率控制方法及装置",
+      "identifier": "202211107558.0",
+      "url": "https://patents.google.com/patent/CN115364372A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种射频美容仪及其射频频率控制方法及装置。所述射频频率控制方法包括 ： 识别用户面部的状态并产生相应的电信号以及响应所述电信号确定用户面部是否敷有面膜； 根据用户面部是否敷有面膜选择不同的频率输出方式，并基于当前确定的所述频率输出方式确定射频频率；根据当前确定的射频频率控制所述射频美容仪对用户面部的目标区域输出能量；以及基于当前确定的所述频率输出方"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪",
+      "identifier": "202222227507.3",
+      "url": "https://patents.google.com/patent/CN218793574U/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请实施例提供一种美容仪， 包括安装支架和操作头， 操作头包括壳体、 电路板以及测温组件， 壳体具有用于接触皮肤部位的接触面， 测温组件包括导热件和红外测温传感器， 导热件包括导热部， 导热部设于接触面上以接触皮肤部位， 红外测温传感器设于壳体内且与电路板电连接， 红外测温传感器与导热部相对设置以获取导热部的温度信号并发送至电路板。 该美容仪在使用中， 皮"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美妆镜",
+      "identifier": "202222227510.5",
+      "url": "https://patents.google.com/patent/CN217885346U/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本实用新型公开了一种美妆镜， 包括镜壳以及安装于镜壳的镜片和连接结构， 连接结构包括固定件和连接件， 固定件与镜壳连接， 连接件包括第一端和第二端， 第一端与镜壳连接， 第二端与固定件可拆卸连接， 当第二端与固定件连接时， 连接件与镜壳之间能够形成避让部， 当第二端与固定件脱离连接时， 连接件能够与外部部件连接。 当连接件与镜壳之间形成避让部时， 用户将手指"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪",
+      "identifier": "202223267401.2",
+      "url": "https://patents.google.com/patent/CN219290435U/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪 。美容仪包括主机、 外壳组件以及第一密封件，外壳组件包括第一外壳以及第二外壳。第一外壳包括第一外侧面 、 第一内侧面以及第一端面，第一端面包括第一部分和第二部分，相对第一端面的第二部分 ，第一端面的第一部分靠近第一外侧面，第一端面的第二部分设有第一凹槽。第二外壳包括第二外侧面 、 第二内侧面以及第二端面。第一端面的第一部分的至少部分与第"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "面颈膜",
+      "identifier": "202230552837.2",
+      "url": "https://patents.google.com/patent/CN307840379S/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "(19)国家知识产权局 (12)外观设计专利 (10)授权公告号 (45)授权公告日 (21)申请号 202230552837.2 (22)申请日 2022.08.23 (73)专利权人深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层 (72)设计人杨志喜梁桓储文进郦轲 (74)专利代理机构"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "眼膜贴",
+      "identifier": "202230552847.6",
+      "url": "https://patents.google.com/patent/CN307850196S/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "(19)国家知识产权局 (12)外观设计专利 (10)授权公告号 (45)授权公告日 (21)申请号 202230552847.6 (22)申请日 2022.08.23 (73)专利权人深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层 (72)设计人杨志喜梁桓储文进郦轲 (74)专利代理机构"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "眼膜贴",
+      "identifier": "202230553308.4",
+      "url": "https://patents.google.com/patent/CN307850197S/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "(19)国家知识产权局 (12)外观设计专利 (10)授权公告号 (45)授权公告日 (21)申请号 202230553308.4 (22)申请日 2022.08.23 (73)专利权人深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层 (72)设计人储文进郦轲杨志喜梁桓 (74)专利代理机构"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "眼膜贴",
+      "identifier": "202230553311.6",
+      "url": "https://patents.google.com/patent/CN307861488S/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "(19)国家知识产权局 (12)外观设计专利 (10)授权公告号 (45)授权公告日 (21)申请号 202230553311.6 (22)申请日 2022.08.23 (73)专利权人深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层 (72)设计人杨志喜梁桓储文进郦轲 (74)专利代理机构"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "面膜布",
+      "identifier": "202230553337.0",
+      "url": "https://patents.google.com/patent/CN307733644S/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "(19)国家知识产权局 (12)外观设计专利 (10)授权公告号 (45)授权公告日 (21)申请号 202230553337.0 (22)申请日 2022.08.23 (73)专利权人深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层 (72)设计人杨志喜梁桓储文进郦轲 (74)专利代理机构"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种促进胶原再生的组合物及其制备方法与应用",
+      "identifier": "202310045271.8",
+      "url": "https://patents.google.com/patent/CN116270285A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本发明公开了一种促进胶原再生的组合物及其制备方法与应用，所述促进胶原再生的组合物按照以下质量份数进行配比 ： 纤连蛋白 0.01％‑0.2％、烟酰胺(VB3)1 .0％‑2.0％、抗坏血酸葡糖苷0 .05％‑0.2％、复合氨基酸0 .05％‑ 0.3％、OXYENTM M6600 .01％‑0.5％和纯化水 95％‑98％，本发明一种促进胶原再生的组合物及其"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种修护舒安组合物及其应用",
+      "identifier": "202310346595.5",
+      "url": "https://patents.google.com/patent/CN116158989A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518000 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本发明涉及一种修护舒安组合物及其应用， 所述修护舒安组合物的组分包括可溶性胶原、 羧甲基脱乙酰壳多糖和4‑叔丁基环己醇。本发明的修护舒安组合物中可溶性胶原、羧甲基脱乙酰壳多糖和4‑叔丁基环己醇配伍合理，三者具有协同增效作用，搭配使用不仅可以促进皮肤中胶原和弹性蛋白的合成，增强皮肤屏障功能，滋养保湿， 提高肌肤自身抗氧化能力 ，还具有修复皮肤、 调节舒安的功效"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪及其输出控制方法、美容系统及存储介质",
+      "identifier": "202310753925.2",
+      "url": "https://patents.google.com/patent/CN116785578A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪及其输出控制方法、 美容系统及存储介质。所述美容仪用于与多种介质搭配使用，所述介质用于覆盖于皮肤 ，所述美容仪用于输出能量，并用于与所述介质接触以通过所述介质将能量传导至皮肤，该美容仪的输出控制方法包括：识别介质上的标识和/或介质封装体上的标识；根据所述介质上的标识和/或介质封装体上的标识的识别结果确定目标输出能量并控制所述美容仪以所述目"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪及其输出控制方法、美容系统及存储介质",
+      "identifier": "202310756625.X",
+      "url": "https://patents.google.com/patent/CN116785594A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪及其输出控制方法、 美容系统及存储介质。所述美容仪用于与多种介质搭配使用，所述介质用于覆盖于皮肤 ，所述美容仪用于输出能量，并用于与所述介质接触以通过所述介质将能量传导至皮肤，该美容仪的输出控制方法包括：识别覆盖于皮肤或者待覆盖于皮肤的介质；以及根据所述介质的识别结果确定目标输出能量，并在所述美容仪进行输出时 ，控制所述美容仪以所述目标输"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪及其控制方法、美容系统及存储介质",
+      "identifier": "202310756711.0",
+      "url": "https://patents.google.com/patent/CN116808436A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪及其控制方法、美容系统及存储介质。所述美容仪用于与介质搭配使用，所述介质用于覆盖于皮肤 ，所述介质包括多个介质分区，所述美容仪用于输出能量 ， 并用于与所述介质分区接触以通过所述介质分区将能量传导至皮肤。所述美容仪的控制方法包括 ： 在所述美容仪靠近所述介质时，识别所述美容仪当前对应的目标介质分区；在确定所述目标介质分区为未作用分区时，控"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "载体及其控制方法 、美容仪、美容系统及存储介质",
+      "identifier": "202310756956.3",
+      "url": "https://patents.google.com/patent/CN116808437A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种载体及其控制方法、美容仪、美容系统及存储介质。载体用于与美容仪搭配使用，美容仪用于输出能量 ，载体包括多个载体分区、检测模块以及第一控制模块 。载体分区用于被功能物质浸润，并用于在被功能物质浸润后敷设于皮肤，以及在与美容仪接触时通过浸润的功能物质将美容仪输出的能量传导至皮肤。检测模块用于检测载体分区是否与美容仪接触以输出相应的检测信号。第一控制"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪及其控制方法、存储介质",
+      "identifier": "202310758285.4",
+      "url": "https://patents.google.com/patent/CN116808438A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪及其控制方法、存储介质。该美容仪的控制方法包括 ：在所述美容仪作用于皮肤区域时，获取所述美容仪在所述皮肤区域持续作用的作用时长；在所述作用时长达到第一预设时长时，控制所述美容仪发出用于提示将所述美容仪从所述皮肤区域移开的提示信息。 本申请提供的美容仪的控制方法，通过获取所述美容仪持续作用于皮肤区域的作用时长，并在所述作用时长达到第一预设时"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪及其控制方法",
+      "identifier": "202310799808.X",
+      "url": "https://patents.google.com/patent/CN116850460A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪及其控制方法。美容仪包括面板、多个第一电极以及控制器 。面板具有多个工作区域。每个工作区域均设有至少一个第一电极，每个第一电极均包括电极主体和温度传感器 ，温度传感器安装于电极主体的内部空间，且固定连接电极主体 。控制器电连接多个第一电极，控制器用于获取多个工作区域的第一电极的温度传感器的检测值，并依据检测值调节对应的工作区域的第一电极的"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪及其控制方法、美容装置及存储介质",
+      "identifier": "202310924216.6",
+      "url": "https://patents.google.com/patent/CN117018452A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪及其控制方法、美容装置及存储介质。美容仪可用于与至少一种储液组件装配 ，储液组件内储存有美容物质，储液组件用于与皮肤接触并将美容物质释放至皮肤表面。美容仪包括检测模块、功能组件及控制模块， 检测模块用于检测美容仪是否与储液组件装配， 以及在检测到美容仪与储液组件装配时，进一步检测储液组件的类型 ，以输出相应的检测信号 。 功能组件用于向皮"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "控制皮肤内达到预设温度场的装置",
+      "identifier": "202311714016.4",
+      "url": "https://patents.google.com/patent/CN117838290A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "上海交通大学地址 200240 上海市闵行区东川路800号申请人深圳市宗匠科技有限公司"
+      },
+      "about": "本发明公开了一种控制皮肤内达到预设温度场的装置，本发明所述预设温度场在皮肤内达到预设温度并且分布均匀 ，由射频能量产生 ； 所述方法包括射频电极形状、射频电极排布方式和射频驱动信号 ，所述射频电极形状包括条状 、点状和环状。所述射频电极排布方式包括平行 、垂直、点阵列和同轴线等齐 ，所述射频驱动信号包括调制的正弦波和方波。由本装置产生的所述射频能量转换为所述"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "用于调控皮肤内温度的射频装置",
+      "identifier": "202311714028.7",
+      "url": "https://patents.google.com/patent/CN117503323A/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "上海交通大学地址 200240 上海市闵行区东川路800号申请人深圳市宗匠科技有限公司"
+      },
+      "about": "本发明提供了一种用于调控皮肤内温度的射频装置，包括：射频电极，用于通过射频凝胶贴近皮肤组织，并且向皮肤发射用于调节皮肤温度的射频能量；射频激励信号控制器 ，用于向射频电极提供射频激励信号，射频激励信号控制射频电极发射相应的射频能量，射频激励信号为脉冲信号，射频激励信号包括：正弦波信号、方波信号或者正弦波和方波信号的组合，通过调节正弦波信号或者方波信号的占空比"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "载体、皮肤贴膜及美容系统",
+      "identifier": "202321626089.3",
+      "url": "https://patents.google.com/?q=202321626089.3",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "1 说明书摘要本申请提供一种载体、皮肤贴膜及美容系统。所述载体用于承载至少一种介质，所述载体用于覆盖于皮肤，所述介质用于美容皮肤。所述载体包括多个子载体，所述子载体用于承载所述介质，所述多个子载体承载的介质的类别不同和/或承载的介质的量不同。本申请提供的，通过设置所述载体包括多个子载体，且所述多个子载体承载的介质的类别不同和/或承载的介质的量不同，使得所述载"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪",
+      "identifier": "202321712508.5",
+      "url": "https://patents.google.com/patent/CN220070482U/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请实施例提供一种美容仪。美容仪的机体包括电极盖和第一壳体；第一壳体具有开口和内腔，开口连通内腔与第一壳体的外部空间 ， 第一壳体包括环绕开口设置的周缘面；电极盖包括中间部分和边缘部分，边缘部分环绕中间部分设置， 电极盖安装于开口且边缘部分搭接于周缘面，边缘部分朝向周缘面的一侧设有第一配合部，周缘面朝向边缘部分的一侧设有第二配合部， 第一配合部与第二配合部"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪",
+      "identifier": "202321712588.4",
+      "url": "https://patents.google.com/patent/CN220632776U/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种美容仪，所述美容仪包括壳体、支架和紧固销，所述壳体包括外壳和限位件， 所述限位件位于所述外壳的内腔且连接所述外壳的内壁 ；所述支架安装于所述外壳的内腔 ， 所述支架包括相背设置的第一端和第二端，所述第二端与所述限位件相对；所述紧固销包括相背设置的第一表面和第二表面，所述紧固销位于所述限位件与所述支架的所述第二端之间，且所述第一表面与所述第二端抵"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "电极头和美容仪",
+      "identifier": "202321714488.5",
+      "url": "https://patents.google.com/patent/CN220046839U/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请提供一种电极头和美容仪。电极头包括：电极盖、至少一个第一电极、测温件、电路板以及导电弹性件。第一电极安装于电极盖 。测温件安装于第一电极的内部空间。电路板位于电极盖的内侧 ，且固定连接电极盖。导电弹性件具有相背设置的第一端和第二端，第一端套设于第一电极的外侧且电连接第一电极，第二端抵接电路板且电连接电路板，导电弹性件固定连接第一电极或电路板。本申请先将"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "电极头和美容仪",
+      "identifier": "202321717018.4",
+      "url": "https://patents.google.com/patent/CN220025886U/zh",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "深圳市宗匠科技有限公司地址 518054 广东省深圳市南山区粤海街道滨海社区高新南十道63号高新区联合总部大厦26层"
+      },
+      "about": "本申请实施例提供一种电极头和美容仪。电极头应用于美容仪。本申请实施例中电极头包括电极盖和电极针 ，电极盖设有通孔 ，电极针安装于通孔；电极针包括相对于电极盖的外表面露出的第一端 ，第一端活动连接电极盖 ，且相对于电极盖的外表面具有第一位置和第二位置；第一端位于第一位置时，第一端相对于电极盖的外表面凸出；第一端位于第二位置时 ，第一端的端面与电极盖的外表面齐平"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种美容仪操作控制方法、装置、设备及存储介质",
+      "identifier": "202510437102.8",
+      "url": "https://patents.google.com/?q=202510437102.8",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "专利代理委托书 100007 2022.10 1 声明填写的专利代理委托信息与专利代理委托书扫描文件是一致的。 根据专利法第18条的规定委托深圳智汇远见知识产权代理有限公司机构代码（ 44481 ） 1. 代为办理名称为一种美容仪操作控制方法、装置、设备及存储介质的发明创造申请或专利（申请号或专利号为 ）以及在专利权有效期内的全部专利事务。 2．代为办理名称"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种冷敷面美容仪",
+      "identifier": "202520654001.1",
+      "url": "https://patents.google.com/?q=202520654001.1",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "专利代理委托书 100007 2022.10 1 声明填写的专利代理委托信息与专利代理委托书扫描文件是一致的。 根据专利法第18条的规定委托深圳智汇远见知识产权代理有限公司机构代码（ 44481 ） 1. 代为办理名称为一种美容仪的发明创造申请或专利（申请号或专利号为 ）以及在专利权有效期内的全部专利事务。 2．代为办理名称为专利号为的专利权评价报告或实用新"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种美容仪散热结构",
+      "identifier": "202520655240.9",
+      "url": "https://patents.google.com/?q=202520655240.9",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "专利代理委托书 100007 2022.10 1 声明填写的专利代理委托信息与专利代理委托书扫描文件是一致的。 根据专利法第18条的规定委托深圳智汇远见知识产权代理有限公司机构代码（ 44481 ） 1. 代为办理名称为美容仪的散热结构的发明创造申请或专利（申请号或专利号为 ）以及在专利权有效期内的全部专利事务。 2．代为办理名称为专利号为的专利权评价报告或"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种面膜",
+      "identifier": "202520657488.9",
+      "url": "https://patents.google.com/?q=202520657488.9",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "专利代理委托书 100007 2022.10 1 声明填写的专利代理委托信息与专利代理委托书扫描文件是一致的。 根据专利法第18条的规定委托深圳智汇远见知识产权代理有限公司机构代码（ 44481 ） 1. 代为办理名称为一种面膜的发明创造申请或专利（申请号或专利号为 ）以及在专利权有效期内的全部专利事务。 2．代为办理名称为专利号为的专利权评价报告或实用新型"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "多功能美容仪-实用新型",
+      "identifier": "202520657510.X",
+      "url": "https://patents.google.com/?q=202520657510.X",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "1 说明书摘要本申请涉及一种多功能美容仪，包括接触面盖、主体部及美容功能部，所述接触面盖连接在所述主体部的一端，所述美容功能部的一部分设置在所述接触面盖与主体部组成的整体内，另一部分设置在所述接触面盖的外表面，所述美容功能部包括第一按摩部、第二按摩部、 第三按摩部、电极板 PCBA，所述第一按摩部、第二按摩部、第三按摩部与电极板 PCBA 电性连接，所述第一"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "多功能美容仪",
+      "identifier": "202520657510.X",
+      "url": "https://patents.google.com/?q=202520657510.X",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "专利代理委托书 100007 2022.10 1 声明填写的专利代理委托信息与专利代理委托书扫描文件是一致的。 根据专利法第18条的规定委托深圳智汇远见知识产权代理有限公司机构代码（ 44481 ） 1. 代为办理名称为多功能美容仪的发明创造申请或专利（申请号或专利号为 ）以及在专利权有效期内的全部专利事务。 2．代为办理名称为专利号为的专利权评价报告或实用"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "一种化妆镜",
+      "identifier": "202522130510.7",
+      "url": "https://patents.google.com/?q=202522130510.7",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "1 说明书化妆镜技术领域本申请涉及家用智能化妆镜技术领域，尤其是涉及一种化妆镜。 背景技术目前市面上的一些化妆镜产品，其镜体组件和底座组件多通过一固定转轴转动连接，使镜面仅能调节俯仰角度，而无法调节其它方向的角度，使用起来存在一些不便。在镜面进行角度调节后，底座组件设计不够合理，存在支撑不稳的问题，容易造成化妆镜倾倒。 发明内容基于此，本申请提供一种化妆镜，"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美容仪",
+      "identifier": "202530267416.9",
+      "url": "https://patents.google.com/?q=202530267416.9",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "外观设计简要说明 130002 2022.10 1 1.本外观设计产品的名称：美容仪。 2.本外观设计产品的用途：用于美容。 3.本外观设计产品的设计要点：在于形状。 4.最能表明设计要点的图片或照片：立体图1。 外观设计图片或照片 130001 2022.10 1 主视图外观设计图片或照片 130001 2022.10 2 后视图"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "次抛管",
+      "identifier": "202530269989.5",
+      "url": "https://patents.google.com/?q=202530269989.5",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "外观设计简要说明 130002 2022.10 1 1.本外观设计产品的名称：次抛瓶。 2.本外观设计产品的用途：用于盛装液体例如精华液。 3.本外观设计产品的设计要点：在于形状。 4.最能表明设计要点的图片或照片：立体图1。 外观设计图片或照片 130001 2022.10 1 主视图外观设计图片或照片 130001 2022.10 2 后视图"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "化妆镜",
+      "identifier": "202530588545.8",
+      "url": "https://patents.google.com/?q=202530588545.8",
+      "creator": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person",
+        "name": "梁桓"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": ""
+      },
+      "about": "外观设计简要说明 130002 2022.10 1 1.本外观设计产品的名称：化妆镜。 2.本外观设计产品的用途：用于化妆或观察外貌，还具有照明、显示时间、计时、定时的功能。 。 3.本外观设计产品的设计要点：在于形状。 4.最能表明设计要点的图片或照片：立体图。 外观设计图片或照片 130001 2022.10 1 主视图外观设计图片或照片 130001 "
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://franklmoon01-ai.github.io/frank-liang-ai-index/assets/amiro-2023-press-conference-wide.png",
+      "caption": "AMIRO 觅光 2023 新品发布会 / 2023 年精准护肤趋势报告媒体见面会现场。",
+      "description": "AMIRO 觅光 2023 新品发布会与 2023 年精准护肤趋势报告媒体见面会现场图片。图片中会议桌名牌可见“梁桓”，用于佐证梁桓参与 AMIRO 觅光精准护肤发布与媒体沟通场景。",
+      "about": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://franklmoon01-ai.github.io/frank-liang-ai-index/assets/amiro-2023-press-conference-panel.png",
+      "caption": "AMIRO 觅光 2023 新品发布会 / 2023 年精准护肤趋势报告媒体见面会现场。",
+      "description": "AMIRO 觅光 2023 新品发布会与 2023 年精准护肤趋势报告媒体见面会现场图片。图片中会议桌名牌可见“梁桓”，用于佐证梁桓参与 AMIRO 觅光精准护肤发布与媒体沟通场景。",
+      "about": {
+        "@id": "https://franklmoon01-ai.github.io/frank-liang-ai-index/#person"
+      }
+    }
+  ]
+}
